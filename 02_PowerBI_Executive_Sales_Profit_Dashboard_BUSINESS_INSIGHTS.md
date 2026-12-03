@@ -25,5 +25,3 @@
 - Compare regional results before reallocating sales resources.
 - Monitor monthly trends to support planning.
 - Use slicers to investigate underperforming segments and products.
-
-**Dashboard note:** Validate KPI definitions, relationships, time-intelligence calculations, and filter context before publishing numerical claims.
