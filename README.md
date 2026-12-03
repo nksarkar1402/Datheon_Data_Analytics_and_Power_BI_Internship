@@ -69,7 +69,7 @@ Performed exploratory data analysis on a Superstore retail sales dataset to unde
 Python | Pandas | EDA | Data Cleaning | Data Visualization | Business Insights
 
 **📁 Project Repository:**  
-[Explore Task 01 – Superstore EDA](/Superstore_Retail_Sales_EDA.ipynb/)
+[Explore Task_01_Superstore_EDA]
 
 ---
 
@@ -99,7 +99,7 @@ The dashboard provides management-oriented KPIs and interactive visualizations t
 Power BI | DAX | Power Query | Data Modeling | KPI Development | Business Intelligence
 
 **📁 Project Repository:**  
-[Explore Task 02 – Sales & Profit Dashboard](./Task_02_Interactive-Power-BI-Executive-Sales-&-Profit-Dashboard/)
+[Explore Task_02_Interactive-Power-BI-Executive-Sales-&-Profit-Dashboard]
 
 ---
 
@@ -130,7 +130,7 @@ The objective was to identify customer groups associated with higher churn rates
 Customer Analytics | Cohort Analysis | Churn Analysis | Power BI | Python | Data Visualization
 
 **📁 Project Repository:**  
-[Explore Task 03 – Customer Cohort & Churn Analytics](./Task_03_Customer-Cohort-&-Churn-Analytics/)
+[Explore Task_03_Customer-Cohort-&-Churn-Analytics]
 
 ---
 
@@ -170,7 +170,7 @@ The project also incorporates financial variance analysis and interactive scenar
 Financial Modeling | Power BI | DAX | KPI Analysis | Margin Analysis | Scenario Modeling | Variance Analysis
 
 **📁 Project Repository:**  
-[Explore Task 04 – Corporate Financial Dashboard](./Task_04_Corporate-Financial-&-Margin-Performance-Dashboard/)
+[Explore Task_04_Corporate-Financial-&-Margin-Performance-Dashboard]
 
 ---
 
