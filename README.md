@@ -1,50 +1,127 @@
-# Datheon Data Analytics & Power BI Internship
+# Interactive Power BI Executive Sales & Profit Dashboard
 
-## About This Repository
-This repository contains my practical projects completed as part of the Datheon Data Analytics and Power BI Internship.
+**Author:** Naba Kumar Sarkar  
+**Project Type:** Business Intelligence | Data Visualization  
+**Tools:** Power BI Desktop, DAX, Power Query, Data Modeling
 
-## Tools & Technologies
-- Python
-- Pandas
-- Matplotlib
-- Jupyter Notebook
-- Microsoft Power BI
-- Power Query
-- DAX
-- Microsoft Excel
+## Project Overview
 
-## Internship Projects
+This project focuses on developing an interactive Executive Sales and Profit Dashboard using Microsoft Power BI.
 
-### Task 1: Exploratory Data Analysis – Superstore Retail Sales
-**Status:** Completed
+The dashboard is designed to help business users monitor sales performance, profitability, product performance, and regional trends through interactive visualizations and dynamic filters.
 
-- Performed data cleaning and data wrangling.
-- Analysed missing values.
-- Explored sales and profit distributions.
-- Identified business insights and trends.
+The project uses a structured data model to organize sales, customer, product, and date information for reporting and analysis.
 
-**Tools:** Python, Pandas, Matplotlib, Jupyter Notebook
+## Project Objectives
 
-### Task 2: Interactive Power BI Executive Sales & Profit Dashboard
-**Status:** In Progress
+- Monitor overall sales and profit performance.
+- Analyze sales trends over time.
+- Identify high-performing and low-performing products.
+- Compare sales and profitability across regions.
+- Evaluate category and sub-category performance.
+- Provide interactive filtering for business analysis.
+- Present key performance indicators in an executive-friendly dashboard.
 
-- To be updated after project completion.
+## Tools and Technologies
 
-**Tools:** Power BI, Power Query, DAX
+- Power BI Desktop
+- DAX – analytical calculations and measures
+- Power Query – data cleaning and transformation
+- Data Modeling – relationship management and star schema
 
-### Task 4: Corporate Financial & Margin Performance Dashboard
-**Status:** Planned
+## Data Model
 
-- To be updated after project completion.
+The planned data model follows a Star Schema approach:
 
-**Tools:** Excel / Power BI
+- **Fact Orders:** Sales transactions and numerical business metrics.
+- **Dim Customer:** Customer-related information.
+- **Dim Product:** Product and category information.
+- **Dim Date:** Calendar and time-related information.
 
-## Key Learning Outcomes
-- Data cleaning and transformation
-- Exploratory data analysis
-- Business insights and reporting
-- Data visualisation
-- Dashboard development
+## Key DAX Measures
 
-## Internship
-Datheon – Data Analytics & Power BI Internship
+The dashboard includes measures such as:
+
+```DAX
+Total Sales =
+SUM(Orders[Sales])
+
+Total Profit =
+SUM(Orders[Profit])
+
+Total Orders =
+DISTINCTCOUNT(Orders[Order ID])
+
+Profit Margin % =
+DIVIDE([Total Profit], [Total Sales], 0)
+
+YoY Sales Growth % =
+DIVIDE(
+    [Total Sales] - [Previous Year Sales],
+    [Previous Year Sales],
+    0
+)
+```
+
+Adjust table and column names to match the actual Power BI data model.
+
+## Dashboard Features
+
+### 1. Executive Overview
+- Total Sales KPI.
+- Total Profit KPI.
+- Total Orders KPI.
+- Profit Margin KPI.
+- Monthly sales performance.
+
+### 2. Sales Analysis
+- Sales by product category.
+- Sales by sub-category.
+- Regional sales comparison.
+- Monthly and yearly sales trends.
+
+### 3. Profitability Analysis
+- Profit by category and sub-category.
+- Regional profit comparison.
+- Profit margin analysis.
+- Identification of high- and low-performing areas.
+
+### 4. Interactive Filters
+- Date filters.
+- Region filters.
+- Category filters.
+- Product-related filters.
+
+## Project Files
+
+```text
+PowerBI_Sales_Profit_Dashboard/
+├── README.md
+├── Superstore_Sales_Profit_Dashboard.pbix
+├── Screenshots/
+└── Reports/
+```
+
+## How to View the Project
+
+1. Download the `.pbix` file from this repository.
+2. Open it using Microsoft Power BI Desktop.
+3. Interact with the report pages, filters, and visualizations.
+
+## Expected Business Value
+
+- Faster monitoring of sales and profit KPIs.
+- Better understanding of product and regional performance.
+- Improved visibility into business trends.
+- Data-driven support for sales and profitability decisions.
+
+## Conclusion
+
+This project demonstrates the use of Power BI, DAX, Power Query, and data modeling to transform sales data into an interactive business intelligence dashboard for executive-level reporting.
+
+## Author
+
+**Naba Kumar Sarkar**  
+Aspiring Data Analyst
+
+GitHub: https://github.com/nksarkar1402
