@@ -1,23 +1,22 @@
 # Business Insights – Interactive Power BI Executive Sales & Profit Dashboard
 
-> Fill in the bracketed fields using your completed Power BI report. Retain only insights supported by your model and visuals.
 
 ## Top 5 Business Insights
 
 1. **Monitor revenue and profit together:** High sales do not automatically mean high profitability. Review sales, profit, and profit margin together to understand which areas generate revenue efficiently.  
-   **Add evidence:** Total sales, total profit, and overall margin: `[values]`.
+   **Add evidence:** Total sales, total profit, and overall margin: `[$2297201,$286397, 12.47%]`.
 
 2. **Product mix influences performance:** Compare category and sub-category sales with profit contribution. Identify products that contribute strongly to both revenue and profit, and high-sales products with weaker profitability.  
-   **Add evidence:** Top sales category and top profit category: `[categories and values]`.
+   **Add evidence:** Top sales category and top profit category: `[Technology:$836154,Technology:$145454]`.
 
 3. **Regional performance varies:** Compare regional sales and profit to identify markets performing strongly and markets that may need pricing, cost, or sales-strategy review.  
-   **Add evidence:** Highest- and lowest-performing regions: `[regions and metrics]`.
+   **Add evidence:** Highest- and lowest-performing regions: `[West:$725458, South:$391722]`.
 
 4. **Monthly trends reveal performance changes:** Use monthly visuals to identify growth periods, seasonal patterns, and months when profit does not follow sales.  
-   **Add evidence:** Strongest month and any notable sales/profit divergence: `[period and values]`.
+   **Add evidence:** Strongest month and any notable sales/profit divergence: `[November 2018:$118448]`.
 
 5. **Interactive filters support focused decisions:** Date, region, category, and product filters allow users to investigate performance at different levels instead of relying only on company-wide totals.  
-   **Add evidence:** One useful filter-based finding: `[observation]`.
+   
 
 ## Recommended Business Actions
 
