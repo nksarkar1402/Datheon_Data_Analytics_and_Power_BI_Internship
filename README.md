@@ -170,7 +170,7 @@ The project also incorporates financial variance analysis and interactive scenar
 Financial Modeling | Power BI | DAX | KPI Analysis | Margin Analysis | Scenario Modeling | Variance Analysis
 
 **📁 Project Repository:**  
-[Explore Task_04_Corporate-Financial-&-Margin-Performance-Dashboard]
+[Explore Task_04_Corporate-Financial-&-Margin-Performance-Dashboard]https://github.com/nksarkar1402/Datheon_Data_Analytics_and_Power_BI_Internship/blob/2936f7edc72b4ac81ba30e87206db7a47fda954e/README.md
 
 ---
 
