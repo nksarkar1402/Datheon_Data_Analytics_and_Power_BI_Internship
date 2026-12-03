@@ -69,7 +69,7 @@ Performed exploratory data analysis on a Superstore retail sales dataset to unde
 Python | Pandas | EDA | Data Cleaning | Data Visualization | Business Insights
 
 **📁 Project Repository:**  
-[Explore Task 01 – Superstore EDA](./Task_01_Superstore_EDA/)
+[Explore Task 01 – Superstore EDA]
 
 ---
 
