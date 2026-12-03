@@ -24,4 +24,3 @@
 - Tailor campaigns to the measured value of customer segments.
 - Use monthly patterns to support inventory and campaign planning.
 
-**Reporting note:** These are insight themes to validate against your completed EDA. Do not publish a suggested pattern as a measured finding unless your notebook supports it.
