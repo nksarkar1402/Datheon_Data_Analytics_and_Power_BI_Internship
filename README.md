@@ -99,7 +99,7 @@ The dashboard provides management-oriented KPIs and interactive visualizations t
 Power BI | DAX | Power Query | Data Modeling | KPI Development | Business Intelligence
 
 **📁 Project Repository:**  
-[Explore Task_02_Interactive-Power-BI-Executive-Sales-&-Profit-Dashboard]
+[Explore Task_02_Interactive-Power-BI-Executive-Sales-&-Profit-Dashboard]https://github.com/nksarkar1402/Datheon_Data_Analytics_and_Power_BI_Internship/blob/51ae01ec12aa1b6c66aa3608c7686e1cc099b853/README.md
 
 ---
 
