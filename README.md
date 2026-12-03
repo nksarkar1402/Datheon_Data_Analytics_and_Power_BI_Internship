@@ -130,7 +130,7 @@ The objective was to identify customer groups associated with higher churn rates
 Customer Analytics | Cohort Analysis | Churn Analysis | Power BI | Python | Data Visualization
 
 **📁 Project Repository:**  
-[Explore Task_03_Customer-Cohort-&-Churn-Analytics]
+[Explore Task_03_Customer-Cohort-&-Churn-Analytics]https://github.com/nksarkar1402/Datheon_Data_Analytics_and_Power_BI_Internship/blob/571d3b3e926fa1036e1f7a959a5a6e36c9b5d5cb/README.md
 
 ---
 
