@@ -70,6 +70,7 @@ Python | Pandas | EDA | Data Cleaning | Data Visualization | Business Insights
 
 **📁 Project Repository:**  
 [Explore Task_01_Superstore_EDA]
+
 ---
 
 ## Project 2: Interactive Power BI Executive Sales & Profit Dashboard
@@ -99,6 +100,7 @@ Power BI | DAX | Power Query | Data Modeling | KPI Development | Business Intell
 
 **📁 Project Repository:**  
 [Explore Task_02_Interactive-Power-BI-Executive-Sales-&-Profit-Dashboard]
+
 ---
 
 ## Project 3: Customer Cohort & Churn Analytics
