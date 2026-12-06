@@ -69,8 +69,7 @@ Performed exploratory data analysis on a Superstore retail sales dataset to unde
 Python | Pandas | EDA | Data Cleaning | Data Visualization | Business Insights
 
 **📁 Project Repository:**  
-[Explore Task_01_Superstore_EDA]https://github.com/nksarkar1402/Datheon_Data_Analytics_and_Power_BI_Internship/blob/617abfa1ec4696f35314e84968110d2d3b069719/README.md
-
+[Explore Task_01_Superstore_EDA]
 ---
 
 ## Project 2: Interactive Power BI Executive Sales & Profit Dashboard
@@ -99,8 +98,7 @@ The dashboard provides management-oriented KPIs and interactive visualizations t
 Power BI | DAX | Power Query | Data Modeling | KPI Development | Business Intelligence
 
 **📁 Project Repository:**  
-[Explore Task_02_Interactive-Power-BI-Executive-Sales-&-Profit-Dashboard]https://github.com/nksarkar1402/Datheon_Data_Analytics_and_Power_BI_Internship/blob/51ae01ec12aa1b6c66aa3608c7686e1cc099b853/README.md
-
+[Explore Task_02_Interactive-Power-BI-Executive-Sales-&-Profit-Dashboard]
 ---
 
 ## Project 3: Customer Cohort & Churn Analytics
@@ -130,7 +128,7 @@ The objective was to identify customer groups associated with higher churn rates
 Customer Analytics | Cohort Analysis | Churn Analysis | Power BI | Python | Data Visualization
 
 **📁 Project Repository:**  
-[Explore Task_03_Customer-Cohort-&-Churn-Analytics]https://github.com/nksarkar1402/Datheon_Data_Analytics_and_Power_BI_Internship/blob/571d3b3e926fa1036e1f7a959a5a6e36c9b5d5cb/README.md
+[Explore Task_03_Customer-Cohort-&-Churn-Analytics]
 
 ---
 
@@ -170,7 +168,7 @@ The project also incorporates financial variance analysis and interactive scenar
 Financial Modeling | Power BI | DAX | KPI Analysis | Margin Analysis | Scenario Modeling | Variance Analysis
 
 **📁 Project Repository:**  
-[Explore Task_04_Corporate-Financial-&-Margin-Performance-Dashboard]https://github.com/nksarkar1402/Datheon_Data_Analytics_and_Power_BI_Internship/blob/2936f7edc72b4ac81ba30e87206db7a47fda954e/README.md
+[Explore Task_04_Corporate-Financial-&-Margin-Performance-Dashboard]
 
 ---
 
